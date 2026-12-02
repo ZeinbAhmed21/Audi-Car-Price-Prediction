@@ -1,5 +1,9 @@
 # 🚗 Audi Car Price Prediction
 
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=2b2b2b&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&labelColor=2b2b2b&logo=scikitlearn&logoColor=white" alt="scikit--learn">
+<img src="https://img.shields.io/badge/Regression-b45309?style=flat-square&labelColor=2b2b2b" alt="Regression"></p>
+
 ## 📌 Project Overview
 
 This project focuses on predicting the selling price of Audi cars using supervised regression techniques.
